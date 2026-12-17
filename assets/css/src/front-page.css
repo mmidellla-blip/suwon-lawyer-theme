@@ -989,7 +989,7 @@ section.response-info .response-info-empty {
 .directions-hours-cols {
   display: grid;
   gap: var(--space-2);
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   align-items: stretch;
 }
 
@@ -1003,18 +1003,15 @@ section.response-info .response-info-empty {
   margin-bottom: var(--space-5);
 }
 
-.directions-hours-col .directions-btn {
-  margin-top: auto;
-  align-self: flex-start;
+.directions-hours-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
 }
 
 @media (min-width: 640px) {
   .directions-address-cols {
     grid-template-columns: 1fr 1fr;
-  }
-
-  .directions-hours-col .directions-btn {
-    margin-top: 0;
   }
 }
 

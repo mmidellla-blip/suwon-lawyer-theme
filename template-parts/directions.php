@@ -84,31 +84,26 @@ $directions_schema = array(
 				<div class="directions-block-content directions-hours-cols">
 					<div class="directions-hours-col">
 						<div class="directions-hours-col-content">
-							<p class="directions-label"><?php esc_html_e( '전화상담', 'della-theme' ); ?></p>
+							<p class="directions-label"><?php esc_html_e( '상담 가능 시간', 'della-theme' ); ?></p>
 							<p class="directions-value">
-								<?php esc_html_e( '월-금 09:00-19:00', 'della-theme' ); ?><br>
-								<?php esc_html_e( '토-일 09:00-18:00', 'della-theme' ); ?>
+								<?php esc_html_e( '월-금 08:00-24:00', 'della-theme' ); ?><br>
+								<?php esc_html_e( '토-일 09:00-19:00', 'della-theme' ); ?>
 							</p>
 							<p class="directions-small">*<?php esc_html_e( '영업시간 외 카카오톡 게시판 문의는 확인 즉시 순차적으로 연락드리고 있습니다.', 'della-theme' ); ?></p>
-						</div>
-						<a href="<?php echo esc_url( 'tel:' . preg_replace( '/[^0-9+]/', '', $phone ) ); ?>" class="directions-btn directions-btn-phone" aria-label="<?php echo esc_attr( sprintf( __( '전화 걸기: %s', 'della-theme' ), $phone ) ); ?>">
-							<span class="directions-btn-icon directions-btn-icon-phone" aria-hidden="true"></span>
-							<?php echo esc_html( $phone ); ?>
-						</a>
-					</div>
-					<div class="directions-hours-col">
-						<div class="directions-hours-col-content">
-							<p class="directions-label"><?php esc_html_e( '방문상담', 'della-theme' ); ?></p>
-							<p class="directions-value"><?php esc_html_e( '월-토 10:00-18:00', 'della-theme' ); ?></p>
-							<p class="directions-highlight directions-value"><?php esc_html_e( '일요일 정기 휴무', 'della-theme' ); ?></p>
 							<p class="directions-small">*<?php esc_html_e( '방문 상담은 사전 예약 후 이용 가능', 'della-theme' ); ?></p>
 							<p class="directions-small">**<?php esc_html_e( '영업시간 외 방문은 유선으로 시간 조율 후 가능합니다.', 'della-theme' ); ?></p>
 						</div>
 						<p class="directions-small"><?php esc_html_e( '상담 시간 선택 후 빠르게 연락드립니다.', 'della-theme' ); ?></p>
-						<a href="<?php echo esc_url( $naver_reserve_url ); ?>" class="directions-btn directions-btn-naver" target="_blank" rel="noopener noreferrer" title="<?php esc_attr_e( '네이버 예약으로 상담 시간 선택', 'della-theme' ); ?>" aria-label="<?php esc_attr_e( '네이버 상담 예약 바로가기', 'della-theme' ); ?>" onclick="if(typeof gtag==='function'){gtag('event','naver_reservation_click',{event_category:'consult',event_label:'naver_reservation'});}">
-							<span class="directions-btn-icon directions-btn-icon-naver" aria-hidden="true">N</span>
-							<?php esc_html_e( '네이버예약', 'della-theme' ); ?> &gt;
-						</a>
+						<div class="directions-hours-actions">
+							<a href="<?php echo esc_url( 'tel:' . preg_replace( '/[^0-9+]/', '', $phone ) ); ?>" class="directions-btn directions-btn-phone" aria-label="<?php echo esc_attr( sprintf( __( '전화 걸기: %s', 'della-theme' ), $phone ) ); ?>">
+								<span class="directions-btn-icon directions-btn-icon-phone" aria-hidden="true"></span>
+								<?php echo esc_html( $phone ); ?>
+							</a>
+							<a href="<?php echo esc_url( $naver_reserve_url ); ?>" class="directions-btn directions-btn-naver" target="_blank" rel="noopener noreferrer" title="<?php esc_attr_e( '네이버 예약으로 상담 시간 선택', 'della-theme' ); ?>" aria-label="<?php esc_attr_e( '네이버 상담 예약 바로가기', 'della-theme' ); ?>" onclick="if(typeof gtag==='function'){gtag('event','naver_reservation_click',{event_category:'consult',event_label:'naver_reservation'});}">
+								<span class="directions-btn-icon directions-btn-icon-naver" aria-hidden="true">N</span>
+								<?php esc_html_e( '네이버예약', 'della-theme' ); ?> &gt;
+							</a>
+						</div>
 					</div>
 				</div>
 			</div>
